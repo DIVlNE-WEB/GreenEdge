@@ -1,0 +1,1020 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Green Edge Architects and Designers | Architecture &amp; Interior Design, Chhatrapati Sambhajinagar</title>
+<meta name="description" content="Green Edge Architects and Designers — architectural design, interior design, home renovation and complete design-build solutions in Chhatrapati Sambhajinagar, Maharashtra.">
+<meta name="keywords" content="architects, interior designers, home renovation, architecture firm, Chhatrapati Sambhajinagar, Cidco, house design, space planning">
+
+<!-- Open Graph -->
+<meta property="og:title" content="Green Edge Architects and Designers">
+<meta property="og:description" content="Designing Spaces That Inspire Living. Architecture, interior design &amp; complete design-build solutions.">
+<meta property="og:type" content="website">
+
+<!-- Fonts: Fraunces (display serif, architectural + organic) + Manrope (clean geometric sans for body/UI) -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<!-- Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+<style>
+/* =========================================================
+   GREEN EDGE ARCHITECTS — DESIGN TOKENS
+   Signature element: the hand-drawn "site plan" line that
+   traces itself across the hero and reappears as a hover
+   trace on every project card — architecture is drawing
+   before it is building.
+   ========================================================= */
+:root{
+  --forest:        #2F4A3C;
+  --forest-deep:   #1D2F26;
+  --wood:          #8A6647;
+  --wood-light:    #B08657;
+  --beige:         #E9DFC7;
+  --cream:         #F6F2E8;
+  --charcoal:      #1B1916;
+  --charcoal-soft: #24211C;
+  --ink:           #2A2620;
+  --line:          rgba(42,38,32,0.14);
+  --line-on-dark:  rgba(246,242,232,0.16);
+
+  --font-display: 'Fraunces', serif;
+  --font-body: 'Manrope', sans-serif;
+
+  --ease: cubic-bezier(.22,.61,.36,1);
+}
+
+*,*::before,*::after{ box-sizing:border-box; margin:0; padding:0; }
+html{ scroll-behavior:smooth; }
+body{
+  font-family: var(--font-body);
+  background: var(--cream);
+  color: var(--ink);
+  line-height:1.6;
+  -webkit-font-smoothing:antialiased;
+  overflow-x:hidden;
+}
+img{ max-width:100%; display:block; }
+a{ color:inherit; text-decoration:none; }
+ul{ list-style:none; }
+button{ font-family:inherit; cursor:pointer; border:none; background:none; }
+section{ position:relative; }
+
+@media (prefers-reduced-motion: reduce){
+  *{ animation-duration:0.01ms !important; animation-iteration-count:1 !important; transition-duration:0.01ms !important; scroll-behavior:auto !important; }
+}
+
+:focus-visible{
+  outline: 2px solid var(--wood-light);
+  outline-offset: 3px;
+}
+
+.container{
+  max-width:1240px;
+  margin:0 auto;
+  padding:0 40px;
+}
+@media (max-width:768px){ .container{ padding:0 24px; } }
+
+.eyebrow{
+  font-family: var(--font-body);
+  font-size:12.5px;
+  font-weight:700;
+  letter-spacing:0.22em;
+  text-transform:uppercase;
+  color:var(--wood-light);
+  display:flex;
+  align-items:center;
+  gap:12px;
+  margin-bottom:20px;
+}
+.eyebrow::before{
+  content:"";
+  width:34px;
+  height:1px;
+  background:var(--wood-light);
+}
+.eyebrow.center{ justify-content:center; }
+.eyebrow.on-dark{ color:var(--beige); }
+
+h1,h2,h3,h4{
+  font-family: var(--font-display);
+  font-weight:500;
+  line-height:1.08;
+  color:var(--forest-deep);
+  letter-spacing:-0.01em;
+}
+.on-dark h2, .on-dark h3, .on-dark h4, h2.on-dark, h3.on-dark { color: var(--cream); }
+
+.section-head{
+  max-width:640px;
+  margin-bottom:64px;
+}
+.section-head.center{ margin-left:auto; margin-right:auto; text-align:center; }
+.section-head p{
+  margin-top:18px;
+  font-size:17px;
+  color:#5b564c;
+  line-height:1.75;
+}
+.on-dark .section-head p{ color:#c9c3b6; }
+
+.btn{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:10px;
+  padding:16px 34px;
+  font-size:13.5px;
+  font-weight:700;
+  letter-spacing:0.08em;
+  text-transform:uppercase;
+  border-radius:2px;
+  transition: all .45s var(--ease);
+  white-space:nowrap;
+}
+.btn-primary{
+  background:var(--forest);
+  color:var(--cream);
+  border:1px solid var(--forest);
+}
+.btn-primary:hover{ background:var(--forest-deep); border-color:var(--forest-deep); transform:translateY(-2px); }
+.btn-outline{
+  background:transparent;
+  color:var(--cream);
+  border:1px solid rgba(246,242,232,0.55);
+}
+.btn-outline:hover{ background:rgba(246,242,232,0.12); border-color:var(--cream); transform:translateY(-2px); }
+.btn-outline.dark{
+  color:var(--forest-deep);
+  border:1px solid var(--ink);
+}
+.btn-outline.dark:hover{ background:var(--ink); color:var(--cream); }
+
+/* =========================== NAV =========================== */
+.nav{
+  position:fixed; top:0; left:0; right:0; z-index:999;
+  padding:26px 0;
+  transition: all .5s var(--ease);
+}
+.nav .container{ display:flex; align-items:center; justify-content:space-between; }
+.nav-logo{
+  font-family:var(--font-display);
+  font-size:21px;
+  letter-spacing:0.01em;
+  color:var(--cream);
+  display:flex; flex-direction:column; line-height:1.1;
+  transition:color .4s var(--ease);
+}
+.nav-logo span{
+  font-family:var(--font-body);
+  font-size:9.5px;
+  font-weight:600;
+  letter-spacing:0.28em;
+  text-transform:uppercase;
+  color:var(--wood-light);
+  margin-top:4px;
+}
+.nav-links{ display:flex; align-items:center; gap:42px; }
+.nav-links a{
+  font-size:13px; font-weight:600; letter-spacing:0.04em;
+  color:var(--cream);
+  position:relative; padding-bottom:4px;
+  transition:color .3s;
+}
+.nav-links a::after{
+  content:""; position:absolute; left:0; bottom:0; width:0; height:1px;
+  background:var(--wood-light); transition:width .35s var(--ease);
+}
+.nav-links a:hover::after{ width:100%; }
+.nav-cta{
+  display:flex; align-items:center; gap:22px;
+}
+.nav-phone{
+  display:flex; align-items:center; gap:8px;
+  font-size:13px; font-weight:700; color:var(--cream);
+}
+.nav-phone i{ color:var(--wood-light); }
+.nav-toggle{ display:none; flex-direction:column; gap:5px; z-index:1001; }
+.nav-toggle span{ width:26px; height:2px; background:var(--cream); transition:.3s; }
+
+.nav.scrolled{
+  background:rgba(27,25,22,0.92);
+  backdrop-filter: blur(10px);
+  padding:16px 0;
+  box-shadow:0 10px 30px rgba(0,0,0,0.15);
+}
+
+@media (max-width:960px){
+  .nav-links{
+    position:fixed; inset:0 0 0 auto; width:min(78vw,340px); height:100vh;
+    background:var(--forest-deep);
+    flex-direction:column; justify-content:center; align-items:flex-start;
+    gap:30px; padding:0 44px;
+    transform:translateX(100%); transition:transform .5s var(--ease);
+  }
+  .nav-links.open{ transform:translateX(0); }
+  .nav-links a{ font-size:18px; }
+  .nav-phone{ display:none; }
+  .nav-toggle{ display:flex; }
+  .nav-toggle.open span:nth-child(1){ transform:translateY(7px) rotate(45deg); }
+  .nav-toggle.open span:nth-child(2){ opacity:0; }
+  .nav-toggle.open span:nth-child(3){ transform:translateY(-7px) rotate(-45deg); }
+}
+
+/* =========================== HERO =========================== */
+.hero{
+  height:100vh; min-height:640px;
+  display:flex; align-items:flex-end;
+  position:relative;
+  color:var(--cream);
+  overflow:hidden;
+}
+.hero-media{ position:absolute; inset:0; z-index:0; }
+.hero-media img{
+  width:100%; height:100%; object-fit:cover;
+  animation: heroZoom 18s var(--ease) forwards;
+}
+@keyframes heroZoom{ from{ transform:scale(1.12);} to{ transform:scale(1);} }
+.hero-media::after{
+  content:"";
+  position:absolute; inset:0;
+  background:
+    linear-gradient(0deg, rgba(19,17,14,0.88) 0%, rgba(19,17,14,0.42) 46%, rgba(19,17,14,0.35) 100%);
+}
+.hero-plan{
+  position:absolute; top:14%; right:6%;
+  width:320px; opacity:0.55; z-index:1;
+  pointer-events:none;
+}
+.hero-plan path{
+  fill:none; stroke:var(--beige); stroke-width:1;
+  stroke-dasharray: 1400; stroke-dashoffset:1400;
+  animation: drawPlan 3.2s var(--ease) .6s forwards;
+}
+@keyframes drawPlan{ to{ stroke-dashoffset:0; } }
+
+.hero-content{
+  position:relative; z-index:2;
+  width:100%;
+  padding-bottom:96px;
+}
+.hero-content .container{ display:flex; flex-direction:column; }
+.hero-tag{
+  opacity:0; animation: riseIn .9s var(--ease) .3s forwards;
+  font-size:12.5px; font-weight:700; letter-spacing:0.3em; text-transform:uppercase;
+  color:var(--wood-light); margin-bottom:26px; display:flex; align-items:center; gap:14px;
+}
+.hero-tag::before{ content:""; width:44px; height:1px; background:var(--wood-light); }
+.hero h1{
+  opacity:0; animation: riseIn 1s var(--ease) .45s forwards;
+  font-size:clamp(42px,6.4vw,84px);
+  color:var(--cream);
+  max-width:920px;
+  font-weight:500;
+}
+.hero h1 em{ font-style:italic; color:var(--wood-light); font-weight:400; }
+.hero p{
+  opacity:0; animation: riseIn 1s var(--ease) .65s forwards;
+  margin-top:26px; max-width:520px;
+  font-size:17px; color:#d8d3c6; line-height:1.8;
+}
+.hero-btns{
+  opacity:0; animation: riseIn 1s var(--ease) .85s forwards;
+  display:flex; gap:18px; margin-top:44px; flex-wrap:wrap;
+}
+@keyframes riseIn{ from{opacity:0; transform:translateY(26px);} to{opacity:1; transform:translateY(0);} }
+
+.hero-scroll{
+  position:absolute; bottom:36px; left:50%; transform:translateX(-50%);
+  z-index:2; display:flex; flex-direction:column; align-items:center; gap:10px;
+  opacity:0; animation: riseIn 1s var(--ease) 1.2s forwards;
+}
+.hero-scroll span{ font-size:10.5px; letter-spacing:0.24em; text-transform:uppercase; color:#c9c3b6; }
+.hero-scroll .line{ width:1px; height:38px; background:linear-gradient(#c9c3b6, transparent); animation: scrollLine 2s ease-in-out infinite; }
+@keyframes scrollLine{ 0%{transform:scaleY(0); transform-origin:top;} 50%{transform:scaleY(1); transform-origin:top;} 51%{transform-origin:bottom;} 100%{transform:scaleY(0); transform-origin:bottom;} }
+
+@media (max-width:640px){
+  .hero-plan{ display:none; }
+  .hero{ align-items:center; }
+  .hero-content{ padding-bottom:0; }
+}
+
+/* ===================== SCROLL REVEAL ===================== */
+.reveal{ opacity:0; transform:translateY(36px); transition:opacity 1s var(--ease), transform 1s var(--ease); }
+.reveal.in{ opacity:1; transform:translateY(0); }
+.reveal-stagger.in .stagger-item{ opacity:1; transform:translateY(0); }
+.stagger-item{ opacity:0; transform:translateY(30px); transition:opacity .8s var(--ease), transform .8s var(--ease); }
+.stagger-item:nth-child(1){ transition-delay:.05s; }
+.stagger-item:nth-child(2){ transition-delay:.15s; }
+.stagger-item:nth-child(3){ transition-delay:.25s; }
+.stagger-item:nth-child(4){ transition-delay:.35s; }
+.stagger-item:nth-child(5){ transition-delay:.45s; }
+.stagger-item:nth-child(6){ transition-delay:.55s; }
+
+/* ===================== ABOUT ===================== */
+.about{ padding:150px 0; background:var(--cream); }
+.about-grid{
+  display:grid; grid-template-columns:0.85fr 1fr; gap:80px; align-items:center;
+}
+.about-media{ position:relative; }
+.about-media .frame{
+  position:absolute; top:-24px; left:-24px; right:24px; bottom:24px;
+  border:1px solid var(--wood-light); z-index:0;
+}
+.about-media img{
+  position:relative; z-index:1;
+  width:100%; height:560px; object-fit:cover;
+}
+.about-badge{
+  position:absolute; z-index:2; bottom:-32px; right:-28px;
+  background:var(--forest); color:var(--cream);
+  padding:30px 32px; text-align:center; width:168px;
+}
+.about-badge .num{ font-family:var(--font-display); font-size:40px; font-weight:500; color:var(--wood-light); }
+.about-badge .lbl{ font-size:11px; letter-spacing:0.12em; text-transform:uppercase; margin-top:6px; color:#d8d3c6; }
+
+.about-copy h2{ font-size:clamp(30px,3.6vw,46px); margin-bottom:26px; }
+.about-copy p{ color:#5b564c; font-size:16.5px; margin-bottom:18px; line-height:1.85; }
+.about-list{ margin-top:30px; display:grid; gap:14px; }
+.about-list li{ display:flex; align-items:center; gap:14px; font-size:15px; color:var(--ink); font-weight:600; }
+.about-list i{ color:var(--wood-light); font-size:14px; }
+
+@media (max-width:960px){
+  .about-grid{ grid-template-columns:1fr; gap:90px; }
+  .about-media{ max-width:480px; margin:0 auto; }
+  .about-badge{ right:0; }
+}
+@media (max-width:640px){ .about{ padding:100px 0; } }
+
+/* ===================== SERVICES ===================== */
+.services{ padding:150px 0; background:var(--forest-deep); position:relative; }
+.services::before{
+  content:""; position:absolute; inset:0;
+  background-image: radial-gradient(circle at 1px 1px, rgba(246,242,232,0.07) 1px, transparent 0);
+  background-size:26px 26px;
+  opacity:0.5;
+}
+.services .container{ position:relative; z-index:1; }
+.services-grid{
+  display:grid; grid-template-columns:repeat(3,1fr); gap:1px;
+  background:var(--line-on-dark);
+  border:1px solid var(--line-on-dark);
+}
+.service-card{
+  background:var(--forest-deep);
+  padding:52px 40px;
+  transition: background .5s var(--ease);
+  position:relative;
+  overflow:hidden;
+}
+.service-card::before{
+  content:""; position:absolute; left:0; bottom:0; width:100%; height:2px;
+  background:var(--wood-light); transform:scaleX(0); transform-origin:left;
+  transition:transform .5s var(--ease);
+}
+.service-card:hover{ background:#233b2f; }
+.service-card:hover::before{ transform:scaleX(1); }
+.service-num{ font-family:var(--font-display); font-style:italic; font-size:14px; color:var(--wood-light); margin-bottom:26px; display:block; }
+.service-icon{
+  width:52px; height:52px; border:1px solid var(--line-on-dark); border-radius:50%;
+  display:flex; align-items:center; justify-content:center; margin-bottom:28px;
+  color:var(--beige); font-size:19px;
+  transition:.4s var(--ease);
+}
+.service-card:hover .service-icon{ border-color:var(--wood-light); color:var(--wood-light); transform:translateY(-4px); }
+.service-card h3{ color:var(--cream); font-size:22px; margin-bottom:14px; font-weight:500; }
+.service-card p{ color:#b7b1a1; font-size:14.5px; line-height:1.75; }
+
+@media (max-width:900px){ .services-grid{ grid-template-columns:repeat(2,1fr); } }
+@media (max-width:640px){ .services{ padding:100px 0; } .services-grid{ grid-template-columns:1fr; } .service-card{ padding:44px 30px; } }
+
+/* ===================== PORTFOLIO ===================== */
+.portfolio{ padding:150px 0; background:var(--cream); }
+.portfolio-grid{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  grid-auto-rows:220px;
+  gap:20px;
+}
+.p-item{ position:relative; overflow:hidden; grid-column:span 2; grid-row:span 1; cursor:pointer; }
+.p-item.tall{ grid-row:span 2; }
+.p-item:nth-child(1){ grid-column:span 2; grid-row:span 2; }
+.p-item:nth-child(2){ grid-column:span 2; }
+.p-item:nth-child(3){ grid-column:span 2; }
+.p-item:nth-child(4){ grid-column:span 1; }
+.p-item:nth-child(5){ grid-column:span 1; }
+.p-item:nth-child(6){ grid-column:span 2; grid-row:span 2; }
+
+.p-item img{
+  width:100%; height:100%; object-fit:cover;
+  transition: transform 1.1s var(--ease), filter .6s var(--ease);
+}
+.p-item:hover img{ transform:scale(1.08); }
+.p-overlay{
+  position:absolute; inset:0;
+  background:linear-gradient(0deg, rgba(19,17,14,0.86) 0%, rgba(19,17,14,0) 55%);
+  display:flex; flex-direction:column; justify-content:flex-end;
+  padding:26px;
+  opacity:0; transition:opacity .5s var(--ease);
+}
+.p-item:hover .p-overlay{ opacity:1; }
+.p-overlay .tag{ font-size:10.5px; letter-spacing:0.18em; text-transform:uppercase; color:var(--wood-light); font-weight:700; margin-bottom:8px; }
+.p-overlay h4{ color:var(--cream); font-size:19px; font-weight:500; }
+.p-item::after{
+  content:""; position:absolute; inset:14px;
+  border:1px solid rgba(246,242,232,0.7);
+  opacity:0; transform:scale(1.03);
+  transition: all .5s var(--ease);
+  pointer-events:none;
+}
+.p-item:hover::after{ opacity:1; transform:scale(1); }
+
+@media (max-width:900px){
+  .portfolio-grid{ grid-template-columns:repeat(2,1fr); grid-auto-rows:240px; }
+  .p-item{ grid-column:span 1 !important; grid-row:span 1 !important; }
+  .p-item:nth-child(1),.p-item:nth-child(6){ grid-row:span 2 !important; }
+}
+@media (max-width:640px){
+  .portfolio{ padding:100px 0; }
+  .portfolio-grid{ grid-template-columns:1fr; }
+  .p-item, .p-item:nth-child(1), .p-item:nth-child(6){ grid-column:span 1 !important; grid-row:span 1 !important; height:280px; }
+}
+
+/* ===================== WHY CHOOSE US ===================== */
+.why{ padding:150px 0; background:var(--beige); }
+.why-grid{ display:grid; grid-template-columns:0.9fr 1.1fr; gap:90px; align-items:start; }
+.why-copy h2{ font-size:clamp(30px,3.6vw,46px); }
+.why-copy p{ margin-top:20px; color:#5b564c; font-size:16.5px; line-height:1.85; }
+.why-list{ display:grid; gap:1px; background:var(--line); border-top:1px solid var(--line); }
+.why-item{
+  display:flex; gap:26px; align-items:flex-start;
+  padding:30px 6px; background:var(--beige);
+  border-bottom:1px solid var(--line);
+}
+.why-item .ic{
+  flex:none; width:50px; height:50px; border-radius:50%;
+  background:var(--cream); border:1px solid var(--line);
+  display:flex; align-items:center; justify-content:center;
+  color:var(--forest); font-size:18px;
+}
+.why-item h4{ font-size:18px; font-weight:600; font-family:var(--font-body); color:var(--forest-deep); margin-bottom:6px; }
+.why-item p{ font-size:14.5px; color:#5b564c; line-height:1.7; }
+
+@media (max-width:900px){ .why-grid{ grid-template-columns:1fr; gap:56px; } }
+@media (max-width:640px){ .why{ padding:100px 0; } }
+
+/* ===================== PROCESS ===================== */
+.process{ padding:150px 0; background:var(--cream); overflow:hidden; }
+.process-track{
+  display:grid; grid-template-columns:repeat(5,1fr); gap:0;
+  position:relative;
+}
+.process-track::before{
+  content:""; position:absolute; top:27px; left:0; right:0; height:1px;
+  background:repeating-linear-gradient(90deg, var(--wood-light) 0 8px, transparent 8px 16px);
+}
+.p-step{ position:relative; padding-right:24px; }
+.p-step .dot{
+  width:56px; height:56px; border-radius:50%;
+  background:var(--cream); border:1px solid var(--forest);
+  display:flex; align-items:center; justify-content:center;
+  font-family:var(--font-display); font-size:19px; color:var(--forest);
+  position:relative; z-index:1; margin-bottom:28px;
+  transition:.4s var(--ease);
+}
+.p-step:hover .dot{ background:var(--forest); color:var(--cream); transform:scale(1.08); }
+.p-step h4{ font-size:18px; font-weight:600; font-family:var(--font-body); margin-bottom:10px; color:var(--forest-deep); }
+.p-step p{ font-size:14px; color:#5b564c; line-height:1.7; }
+
+@media (max-width:900px){
+  .process-track{ grid-template-columns:1fr; gap:44px; }
+  .process-track::before{ display:none; }
+}
+@media (max-width:640px){ .process{ padding:100px 0; } }
+
+/* ===================== REVIEWS ===================== */
+.reviews{ padding:150px 0; background:var(--forest-deep); position:relative; }
+.reviews .container{ position:relative; z-index:1; }
+.review-track{ display:grid; grid-template-columns:repeat(3,1fr); gap:30px; }
+.review-card{
+  background:#233b2f; padding:44px 36px;
+  border:1px solid var(--line-on-dark);
+  display:flex; flex-direction:column; gap:22px;
+}
+.review-stars{ color:var(--wood-light); font-size:13px; letter-spacing:3px; }
+.review-card p{ color:#d8d3c6; font-size:15.5px; line-height:1.85; font-style:italic; font-family:var(--font-display); font-weight:400; }
+.review-person{ display:flex; align-items:center; gap:14px; margin-top:auto; }
+.review-avatar{
+  width:44px; height:44px; border-radius:50%;
+  background:var(--wood); color:var(--cream);
+  display:flex; align-items:center; justify-content:center;
+  font-family:var(--font-display); font-size:15px;
+}
+.review-person .name{ font-size:14.5px; font-weight:700; color:var(--cream); }
+.review-person .role{ font-size:12.5px; color:#9a9484; }
+
+@media (max-width:900px){ .review-track{ grid-template-columns:1fr; } }
+@media (max-width:640px){ .reviews{ padding:100px 0; } }
+
+/* ===================== CONTACT ===================== */
+.contact{ padding:150px 0 0; background:var(--cream); }
+.contact-grid{ display:grid; grid-template-columns:0.85fr 1.15fr; gap:0; border:1px solid var(--line); }
+.contact-info{
+  background:var(--forest); color:var(--cream); padding:70px 56px;
+}
+.contact-info h2{ color:var(--cream); font-size:clamp(28px,3vw,38px); margin-bottom:20px; }
+.contact-info > p{ color:#c9c3b6; font-size:15.5px; line-height:1.8; margin-bottom:44px; }
+.c-row{ display:flex; gap:18px; padding:22px 0; border-top:1px solid var(--line-on-dark); }
+.c-row:last-of-type{ border-bottom:1px solid var(--line-on-dark); }
+.c-row .ic{ flex:none; width:38px; height:38px; border-radius:50%; border:1px solid var(--line-on-dark); display:flex; align-items:center; justify-content:center; color:var(--wood-light); font-size:14px; }
+.c-row .txt-label{ font-size:11px; letter-spacing:0.14em; text-transform:uppercase; color:var(--wood-light); font-weight:700; margin-bottom:6px; }
+.c-row .txt-val{ font-size:14.5px; color:var(--cream); line-height:1.65; }
+.contact-btns{ display:flex; gap:14px; margin-top:38px; flex-wrap:wrap; }
+.btn-call{ background:var(--cream); color:var(--forest-deep); }
+.btn-call:hover{ background:#fff; transform:translateY(-2px); }
+.btn-whatsapp{ background:#25D366; color:#0c2016; border-color:#25D366; }
+.btn-whatsapp:hover{ background:#1fbd5a; transform:translateY(-2px); }
+
+.contact-map{ position:relative; min-height:480px; background:var(--beige); }
+.contact-map iframe{ width:100%; height:100%; min-height:480px; border:0; filter:grayscale(35%) contrast(1.05); }
+
+@media (max-width:900px){
+  .contact-grid{ grid-template-columns:1fr; }
+  .contact-info{ padding:56px 34px; }
+}
+
+/* ===================== FOOTER ===================== */
+.footer{ background:var(--charcoal); color:#a49d8c; padding:80px 0 0; margin-top:0; }
+.footer-grid{ display:grid; grid-template-columns:1.4fr 1fr 1fr 1fr; gap:60px; padding-bottom:64px; border-bottom:1px solid rgba(246,242,232,0.08); }
+.footer-brand{ font-family:var(--font-display); font-size:24px; color:var(--cream); margin-bottom:16px; }
+.footer-brand span{ display:block; font-family:var(--font-body); font-size:10px; letter-spacing:0.24em; color:var(--wood-light); margin-top:6px; text-transform:uppercase; }
+.footer p{ font-size:14px; line-height:1.8; max-width:280px; }
+.footer h5{ color:var(--cream); font-size:13px; letter-spacing:0.08em; text-transform:uppercase; margin-bottom:22px; font-weight:700; font-family:var(--font-body); }
+.footer ul li{ margin-bottom:13px; font-size:14px; }
+.footer ul li a{ transition:color .3s; }
+.footer ul li a:hover{ color:var(--wood-light); }
+.footer-social{ display:flex; gap:12px; margin-top:22px; }
+.footer-social a{
+  width:38px; height:38px; border-radius:50%; border:1px solid rgba(246,242,232,0.15);
+  display:flex; align-items:center; justify-content:center; transition:.3s;
+}
+.footer-social a:hover{ background:var(--wood-light); border-color:var(--wood-light); color:var(--charcoal); }
+.footer-bottom{
+  display:flex; justify-content:space-between; align-items:center;
+  padding:26px 0; font-size:12.5px; flex-wrap:wrap; gap:10px;
+}
+.footer-bottom a{ color:#a49d8c; }
+.footer-bottom a:hover{ color:var(--wood-light); }
+
+@media (max-width:900px){ .footer-grid{ grid-template-columns:1fr 1fr; } }
+@media (max-width:560px){ .footer-grid{ grid-template-columns:1fr; } }
+
+/* Back to top */
+.to-top{
+  position:fixed; bottom:28px; right:28px; z-index:900;
+  width:50px; height:50px; border-radius:50%;
+  background:var(--forest); color:var(--cream);
+  display:flex; align-items:center; justify-content:center;
+  opacity:0; visibility:hidden; transform:translateY(10px);
+  transition:.4s var(--ease); box-shadow:0 10px 26px rgba(0,0,0,0.25);
+}
+.to-top.show{ opacity:1; visibility:visible; transform:translateY(0); }
+.to-top:hover{ background:var(--forest-deep); }
+</style>
+</head>
+<body>
+
+<!-- =========================== NAVIGATION =========================== -->
+<header class="nav" id="nav">
+  <div class="container">
+    <a href="#home" class="nav-logo">
+      GREEN EDGE
+      <span>Architects &amp; Designers</span>
+    </a>
+
+    <!-- Replace nav links / add or remove sections as needed -->
+    <nav class="nav-links" id="navLinks">
+      <a href="#about" class="nav-link-item">About</a>
+      <a href="#services" class="nav-link-item">Services</a>
+      <a href="#portfolio" class="nav-link-item">Portfolio</a>
+      <a href="#process" class="nav-link-item">Process</a>
+      <a href="#reviews" class="nav-link-item">Reviews</a>
+      <a href="#contact" class="nav-link-item">Contact</a>
+    </nav>
+
+    <div class="nav-cta">
+      <a href="tel:+917030153884" class="nav-phone"><i class="fa-solid fa-phone"></i> 070301 53884</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<!-- =========================== HERO =========================== -->
+<section class="hero" id="home">
+  <div class="hero-media">
+    <!-- REPLACE: hero background image (luxury home / interior), keep aspect wide -->
+    <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1920&q=80" alt="Modern luxury home exterior with natural wood and greenery designed by Green Edge Architects">
+  </div>
+
+  <!-- Signature line-drawing: a floor-plan sketch that draws itself on load -->
+  <svg class="hero-plan" viewBox="0 0 300 300" aria-hidden="true">
+    <path d="M20 260 L20 60 L140 60 L140 20 L280 20 L280 160 L200 160 L200 260 Z M140 60 L140 160 L200 160 M20 160 L100 160 L100 260 M220 20 L220 60 M100 60 L100 100 L20 100"/>
+  </svg>
+
+  <div class="hero-content">
+    <div class="container">
+      <div class="hero-tag">Architecture &amp; Interior Studio — Chhatrapati Sambhajinagar</div>
+      <h1>Designing Spaces <br>That <em>Inspire</em> Living</h1>
+      <p>Green Edge Architects and Designers crafts homes and interiors where natural materials, light and thoughtful planning come together — from the first sketch to the final handover.</p>
+      <div class="hero-btns">
+        <a href="#portfolio" class="btn btn-primary">View Our Work</a>
+        <a href="#contact" class="btn btn-outline">Contact Us</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero-scroll">
+    <span>Scroll</span>
+    <div class="line"></div>
+  </div>
+</section>
+
+<!-- =========================== ABOUT =========================== -->
+<section class="about" id="about">
+  <div class="container about-grid">
+    <div class="about-media reveal">
+      <div class="frame"></div>
+      <!-- REPLACE: about section image (studio / interior detail) -->
+      <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1000&q=80" alt="Interior design detail with wood tones and greenery by Green Edge Architects">
+      <div class="about-badge">
+        <div class="num">10+</div>
+        <div class="lbl">Years Shaping Spaces</div>
+      </div>
+    </div>
+
+    <div class="about-copy reveal">
+      <div class="eyebrow">About Green Edge</div>
+      <h2>Where Architecture Meets a Quieter, Greener Way of Living</h2>
+      <p>Green Edge Architects and Designers is a design-build studio that shapes homes and interiors around the people who live in them. Every project starts with how a family actually moves through a space — light in the mornings, quiet corners in the evenings, room to grow.</p>
+      <p>We design new homes, renovate tired ones, and plan interiors down to the last joinery detail — pairing natural materials like timber and stone with clean, modern forms, and following each project through construction so the finished space matches the drawing.</p>
+      <ul class="about-list">
+        <li><i class="fa-solid fa-check"></i> In-house architecture &amp; interior teams</li>
+        <li><i class="fa-solid fa-check"></i> End-to-end design &amp; build execution</li>
+        <li><i class="fa-solid fa-check"></i> Material-led, sustainable design thinking</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- =========================== SERVICES =========================== -->
+<section class="services" id="services">
+  <div class="container">
+    <div class="section-head center on-dark reveal">
+      <div class="eyebrow center on-dark">What We Do</div>
+      <h2>Services Built Around Every Stage of Your Space</h2>
+      <p>From the first concept sketch to the final coat of finish — a complete set of services for building and living well.</p>
+    </div>
+
+    <div class="services-grid reveal-stagger reveal">
+      <div class="service-card stagger-item">
+        <span class="service-num">01</span>
+        <div class="service-icon"><i class="fa-solid fa-compass-drafting"></i></div>
+        <h3>Architectural Design</h3>
+        <p>Site-responsive architecture that balances structure, light and natural surroundings from the ground up.</p>
+      </div>
+      <div class="service-card stagger-item">
+        <span class="service-num">02</span>
+        <div class="service-icon"><i class="fa-solid fa-couch"></i></div>
+        <h3>Interior Design</h3>
+        <p>Considered interiors — layout, material and lighting design tailored to how each room is actually used.</p>
+      </div>
+      <div class="service-card stagger-item">
+        <span class="service-num">03</span>
+        <div class="service-icon"><i class="fa-solid fa-house"></i></div>
+        <h3>House Design</h3>
+        <p>Bespoke residential design, from compact plots to expansive family homes, built around your daily life.</p>
+      </div>
+      <div class="service-card stagger-item">
+        <span class="service-num">04</span>
+        <div class="service-icon"><i class="fa-solid fa-hammer"></i></div>
+        <h3>Home Renovation</h3>
+        <p>Reworking existing homes with better planning, updated finishes and a fresher architectural language.</p>
+      </div>
+      <div class="service-card stagger-item">
+        <span class="service-num">05</span>
+        <div class="service-icon"><i class="fa-solid fa-ruler-combined"></i></div>
+        <h3>Space Planning</h3>
+        <p>Efficient, comfortable layouts that make every square foot of a home or office work harder.</p>
+      </div>
+      <div class="service-card stagger-item">
+        <span class="service-num">06</span>
+        <div class="service-icon"><i class="fa-solid fa-city"></i></div>
+        <h3>Complete Design &amp; Build</h3>
+        <p>A single studio managing design and construction together, for a result that matches the vision exactly.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =========================== PORTFOLIO =========================== -->
+<section class="portfolio" id="portfolio">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="eyebrow">Selected Work</div>
+      <h2>A Portfolio of Homes, Interiors &amp; Renovations</h2>
+      <p>A glimpse of recent architectural and interior projects — modern homes, reimagined interiors, and renovated spaces.</p>
+    </div>
+
+    <!-- REPLACE: portfolio images with real project photography -->
+    <div class="portfolio-grid reveal">
+      <div class="p-item">
+        <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=900&q=80" alt="Modern living room interior design project">
+        <div class="p-overlay"><div class="tag">Interior Design</div><h4>Wood &amp; Light Residence</h4></div>
+      </div>
+      <div class="p-item">
+        <img src="https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea?auto=format&fit=crop&w=900&q=80" alt="Modern architectural home design project">
+        <div class="p-overlay"><div class="tag">Architecture</div><h4>Cidco Family Home</h4></div>
+      </div>
+      <div class="p-item">
+        <img src="https://images.unsplash.com/photo-1600566752355-35792bedcfea?auto=format&fit=crop&w=900&q=80" alt="Modern kitchen interior renovation project">
+        <div class="p-overlay"><div class="tag">Renovation</div><h4>Courtyard Kitchen</h4></div>
+      </div>
+      <div class="p-item">
+        <img src="https://images.unsplash.com/photo-1502005229762-cf1b2da7c5d6?auto=format&fit=crop&w=900&q=80" alt="Contemporary architecture building design">
+        <div class="p-overlay"><div class="tag">Architecture</div><h4>Green Terrace House</h4></div>
+      </div>
+      <div class="p-item">
+        <img src="https://images.unsplash.com/photo-1600585152220-90363fe7e115?auto=format&fit=crop&w=900&q=80" alt="Bedroom interior design project">
+        <div class="p-overlay"><div class="tag">Interior Design</div><h4>Quiet Corner Bedroom</h4></div>
+      </div>
+      
+    </div>
+  </div>
+</section>
+
+<!-- =========================== WHY CHOOSE US =========================== -->
+<section class="why" id="why">
+  <div class="container why-grid">
+    <div class="why-copy reveal">
+      <div class="eyebrow">Why Green Edge</div>
+      <h2>Designed With Care, Built With Precision</h2>
+      <p>We stay close to every project — from the first concept to the final walkthrough — so what gets built is exactly what was promised.</p>
+    </div>
+
+    <div class="why-list reveal-stagger reveal">
+      <div class="why-item stagger-item">
+        <div class="ic"><i class="fa-solid fa-lightbulb"></i></div>
+        <div><h4>Creative Designs</h4><p>Original design concepts shaped around your site, budget and way of living — never a copy-paste plan.</p></div>
+      </div>
+      <div class="why-item stagger-item">
+        <div class="ic"><i class="fa-solid fa-medal"></i></div>
+        <div><h4>Quality Work</h4><p>Considered material selection and detailing that hold up in daily use, not just in renders.</p></div>
+      </div>
+      <div class="why-item stagger-item">
+        <div class="ic"><i class="fa-solid fa-broom"></i></div>
+        <div><h4>Clean Execution</h4><p>Organised site management and clear timelines, from groundwork to final finishing.</p></div>
+      </div>
+      <div class="why-item stagger-item">
+        <div class="ic"><i class="fa-solid fa-handshake"></i></div>
+        <div><h4>Customer Satisfaction</h4><p>Close collaboration at every stage, so decisions stay in your hands throughout the project.</p></div>
+      </div>
+      <div class="why-item stagger-item">
+        <div class="ic"><i class="fa-solid fa-seedling"></i></div>
+        <div><h4>Modern Concepts</h4><p>Contemporary architectural thinking balanced with natural, sustainable materials.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =========================== PROCESS =========================== -->
+<section class="process" id="process">
+  <div class="container">
+    <div class="section-head center reveal">
+      <div class="eyebrow center">How We Work</div>
+      <h2>Our Process, Step by Step</h2>
+      <p>A clear, structured path from your first idea to the finished space.</p>
+    </div>
+
+    <div class="process-track reveal-stagger reveal">
+      <div class="p-step stagger-item">
+        <div class="dot">01</div>
+        <h4>Consultation</h4>
+        <p>Understanding your site, needs, budget and vision for the space.</p>
+      </div>
+      <div class="p-step stagger-item">
+        <div class="dot">02</div>
+        <h4>Planning</h4>
+        <p>Space planning and layouts that make the most of every corner.</p>
+      </div>
+      <div class="p-step stagger-item">
+        <div class="dot">03</div>
+        <h4>Design</h4>
+        <p>Detailed architectural and interior design, refined with your input.</p>
+      </div>
+      <div class="p-step stagger-item">
+        <div class="dot">04</div>
+        <h4>Execution</h4>
+        <p>On-site construction and fit-out, managed closely from start to finish.</p>
+      </div>
+      <div class="p-step stagger-item">
+        <div class="dot">05</div>
+        <h4>Final Result</h4>
+        <p>A finished home or interior, handed over ready to live in.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =========================== REVIEWS =========================== -->
+<section class="reviews" id="reviews">
+  <div class="container">
+    <div class="section-head center on-dark reveal">
+      <div class="eyebrow center on-dark">Client Reviews</div>
+      <h2>What Clients Say About Working With Us</h2>
+    </div>
+
+    <div class="review-track reveal-stagger reveal">
+      <div class="review-card stagger-item">
+        <div class="review-stars">★★★★★</div>
+        <p>"The final result was cleaner and more thoughtful than anything we'd pictured — every detail was handled with real care."</p>
+        <div class="review-person">
+          <div class="review-avatar">R</div>
+          <div><div class="name">Rohit Deshmukh</div><div class="role">Residential Client, Cidco</div></div>
+        </div>
+      </div>
+      <div class="review-card stagger-item">
+        <div class="review-stars">★★★★★</div>
+        <p>"Our renovation was managed smoothly from day one. Clean site, clear updates, and an amazing finished home."</p>
+        <div class="review-person">
+          <div class="review-avatar">P</div>
+          <div><div class="name">Priya Kulkarni</div><div class="role">Home Renovation Client</div></div>
+        </div>
+      </div>
+      <div class="review-card stagger-item">
+        <div class="review-stars">★★★★★</div>
+        <p>"Green Edge understood exactly what we wanted and translated it into a space that feels calm and genuinely ours."</p>
+        <div class="review-person">
+          <div class="review-avatar">S</div>
+          <div><div class="name">Sanjay Patil</div><div class="role">Interior Design Client</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =========================== CONTACT =========================== -->
+<section class="contact" id="contact">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="eyebrow">Get In Touch</div>
+      <h2>Let's Start Designing Your Space</h2>
+      <p>Reach out for a consultation — by phone, WhatsApp, or in person at our studio.</p>
+    </div>
+
+    <div class="contact-grid reveal">
+      <div class="contact-info">
+        <h2>Visit or Reach Us</h2>
+        <p>We're happy to walk through your project in person or over a call — Monday to Saturday.</p>
+
+        <div class="c-row">
+          <div class="ic"><i class="fa-solid fa-location-dot"></i></div>
+          <div>
+            <div class="txt-label">Studio Address</div>
+            <!-- REPLACE: update address if it ever changes -->
+            <div class="txt-val">Water Tank, Plot No. 07, F-2, Chowk to High Court Road, Near Pundlik Nagar Road, Hanuman Nagar, Sector N 4, Cidco, Chhatrapati Sambhajinagar, Maharashtra 431009</div>
+          </div>
+        </div>
+        <div class="c-row">
+          <div class="ic"><i class="fa-solid fa-phone"></i></div>
+          <div>
+            <div class="txt-label">Phone</div>
+            <div class="txt-val">070301 53884</div>
+          </div>
+        </div>
+        <div class="c-row">
+          <div class="ic"><i class="fa-solid fa-clock"></i></div>
+          <div>
+            <div class="txt-label">Working Hours</div>
+            <div class="txt-val">Monday – Saturday: 10:00 AM – 7:00 PM<br>Sunday: Closed</div>
+          </div>
+        </div>
+
+        <div class="contact-btns">
+          <a href="tel:+917030153884" class="btn btn-primary btn-call"><i class="fa-solid fa-phone"></i> Call Now</a>
+          <a href="https://wa.me/917030153884" target="_blank" rel="noopener" class="btn btn-primary btn-whatsapp"><i class="fa-brands fa-whatsapp"></i> WhatsApp Us</a>
+        </div>
+      </div>
+
+      <div class="contact-map">
+        <!-- Google Map embed centered on the given address -->
+        <iframe
+          src="https://www.google.com/maps?q=Water+Tank+Plot+No.07+F-2+Chowk+to+High+Court+Road+Hanuman+Nagar+Sector+N+4+Cidco+Chhatrapati+Sambhajinagar+Maharashtra+431009&output=embed"
+          allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+          title="Green Edge Architects and Designers location map"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =========================== FOOTER =========================== -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">GREEN EDGE <span>Architects &amp; Designers</span></div>
+        <p>Designing homes and interiors that feel considered, natural and built to last — in Chhatrapati Sambhajinagar and beyond.</p>
+        <div class="footer-social">
+          <!-- REPLACE: social links -->
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="https://wa.me/917030153884" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+        </div>
+      </div>
+
+      <div>
+        <h5>Studio</h5>
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#portfolio">Portfolio</a></li>
+          <li><a href="#process">Process</a></li>
+          <li><a href="#reviews">Reviews</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h5>Services</h5>
+        <ul>
+          <li><a href="#services">Architectural Design</a></li>
+          <li><a href="#services">Interior Design</a></li>
+          <li><a href="#services">Home Renovation</a></li>
+          <li><a href="#services">Design &amp; Build</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h5>Contact</h5>
+        <ul>
+          <li>070301 53884</li>
+          <li>Mon – Sat: 10 AM – 7 PM</li>
+          <li>Cidco, Chhatrapati Sambhajinagar</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>© <span id="year"></span> Green Edge Architects and Designers. All rights reserved.</span>
+      <span>Crafted with care for spaces that inspire living.</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+
+<script>
+document.getElementById('year').textContent = new Date().getFullYear();
+
+/* Nav scroll state */
+const nav = document.getElementById('nav');
+const toTop = document.getElementById('toTop');
+window.addEventListener('scroll', () => {
+  const y = window.scrollY;
+  nav.classList.toggle('scrolled', y > 60);
+  toTop.classList.toggle('show', y > 700);
+}, { passive:true });
+
+/* Mobile nav toggle */
+const navToggle = document.getElementById('navToggle');
+const navLinks = document.getElementById('navLinks');
+navToggle.addEventListener('click', () => {
+  navToggle.classList.toggle('open');
+  navLinks.classList.toggle('open');
+});
+document.querySelectorAll('.nav-link-item').forEach(link => {
+  link.addEventListener('click', () => {
+    navToggle.classList.remove('open');
+    navLinks.classList.remove('open');
+  });
+});
+
+/* Back to top */
+toTop.addEventListener('click', () => window.scrollTo({ top:0, behavior:'smooth' }));
+
+/* Scroll reveal */
+const revealEls = document.querySelectorAll('.reveal');
+const io = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      entry.target.classList.add('in');
+      io.unobserve(entry.target);
+    }
+  });
+}, { threshold: 0.15 });
+revealEls.forEach(el => io.observe(el));
+</script>
+</body>
+</html>
